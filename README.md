@@ -24,4 +24,7 @@ Asegúrate de tener instalado **Python 3.8+**, **Blender 3.6+** y **ROS (Noetic 
 git clone https://github.com/sayenpato33-hue/proyecto-mocap-robot.git
 cd proyecto-mocap-robot
 ```
+### 2. Instalar dependencias
 
+```bash
+pip install -r requirements.txt
